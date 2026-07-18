@@ -1,7 +1,17 @@
-# Fix: Volume keys don't change loudness on Lenovo ThinkBook 14 G8+ AHP (Linux)
+# Lenovo ThinkBook 14 G8+ AHP on Linux — fixes & setup guide
+
+Everything needed to make this laptop work beautifully on Linux.
 
 **Machine:** Lenovo ThinkBook 14 G8+ AHP (model 21VR), AMD Ryzen AI, Realtek ALC287 HDA codec
 **OS:** Ubuntu 26.04 LTS (KDE/Kubuntu), kernel 7.0.0-27-generic, PipeWire 1.6.2
+
+## Fixes
+
+1. [Volume keys don't change speaker loudness](#fix-volume-keys-dont-change-speaker-loudness)
+
+---
+
+# Fix: Volume keys don't change speaker loudness
 
 ## Symptom
 
